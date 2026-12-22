@@ -1,0 +1,31 @@
+@theme {
+--color-background: #F1FAFA;
+--color-surface: #FFFFFF;
+--color-primary: #0E7490;
+--color-secondary: #DBF2F3;
+--color-accent: #8DDAD9;
+--color-text: #173B46;
+/* Typography */
+--font-sans: "Inter", "Noto Sans JP", sans-serif;
+--text-hero: 3rem;
+--text-heading: 2rem;
+--text-subheading: 1.5rem;
+--text-card: 1.25rem;
+--text-body: 1rem;
+--text-caption: 0.875rem;
+
+/* Spacing */
+--spacing-gutter: 1.5rem;
+--spacing-card: 1.5rem;
+--spacing-section-sm: 4rem;
+--spacing-section: 6rem;
+
+/* Border Radius */
+--radius-button: 0.5rem;
+--radius-card: 1rem;
+--radius-tag: 9999px;
+
+/* Shadow */
+--shadow-card: 0 4px 16px rgb(23 45 64 / 0.08);
+--shadow-card-hover: 0 8px 24px rgb(23 45 64 / 0.12);
+}
