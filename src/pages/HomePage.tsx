@@ -1,23 +1,23 @@
-
-import { Link } from 'react-router'
-
 export function HomePage() {
   return (
-    <main className="min-h-screen bg-gray-100 p-10">
-      <h1 className="text-4xl font-bold text-emerald-700">
-        Ayano Portfolio
+    <main className="p-8">
+      <h1 className="text-heading text-primary">
+        デザイントークン確認
       </h1>
 
-      <p className="mt-4 text-gray-600">
-        Tailwind CSS・React Routerの動作確認
-      </p>
+      <div className="mt-6 rounded-card bg-surface p-card shadow-card">
+        <h2 className="text-subheading">
+          サンプルカード
+        </h2>
 
-      <Link
-        to="/projects/sample"
-        className="mt-6 inline-block rounded-lg bg-emerald-600 px-6 py-3 text-white hover:bg-emerald-700"
-      >
-        制作物の詳細を見る
-      </Link>
+        <p className="text-body text-muted">
+          デザインの反映を確認しています。
+        </p>
+
+        <button className="mt-4 rounded-button bg-primary px-6 py-3 text-white">
+          サンプルボタン
+        </button>
+      </div>
     </main>
-  )
+  );
 }
