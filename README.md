@@ -73,3 +73,4 @@ export default defineConfig([
 ])
 
 ```
+CI動作確認
