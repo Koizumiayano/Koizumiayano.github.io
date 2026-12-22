@@ -92,30 +92,6 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* スクロールボタン */}
-      <div className="relative z-10 mt-12 flex justify-center">
-        <button
-          type="button"
-          onClick={handleScroll}
-          aria-label="自己紹介セクションへスクロール"
-          className="
-            hero-scroll
-            flex flex-col items-center gap-2
-            rounded-button p-3 text-primary
-          "
-        >
-          <span className="text-caption tracking-widest">
-            SCROLL
-          </span>
-
-          <span
-            aria-hidden="true"
-            className="hero-scroll-arrow"
-          >
-            ↓
-          </span>
-        </button>
-      </div>
     </section>
   );
 }
