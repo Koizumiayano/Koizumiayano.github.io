@@ -3,17 +3,8 @@ import { MediaImage } from "../components/ui/MediaImage";
 import "../styles/hero.css";
 
 export function HeroSection() {
-  const handleScroll = () => {
-    const about = document.getElementById("about");
+  
 
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    about?.scrollIntoView({
-      behavior: reducedMotion ? "instant" : "smooth",
-    });
-  };
 
   return (
     <section
