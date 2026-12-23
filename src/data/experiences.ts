@@ -23,7 +23,7 @@ export const experiences: Experience[] = [
     title: "freee株式会社/ビジネス職インターンシップ",
     organization: "freee株式会社",
     description:
-      "機械学習を活用した新規授業の提案",
+      "機械学習を活用した新規事業の提案",
   },
   
   
