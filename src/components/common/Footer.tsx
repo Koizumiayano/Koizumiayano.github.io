@@ -1,4 +1,5 @@
 import { profile } from "../../data/profile";
+import { FaGithub } from "react-icons/fa";
 
 export function Footer() {
   return (
@@ -28,16 +29,18 @@ export function Footer() {
             </a>
           )}
 
-          {profile.github && (
-            <a
-              href={profile.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent"
-            >
-              GitHub
-            </a>
-          )}
+        <a
+        href={profile.github}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHubプロフィールを開く（別タブ）"
+        className="relative -top-[12px]flex flex-wrap items-center gap-6"
+        >
+        <FaGithub
+        size={28}
+        aria-hidden="true"
+        />
+</a>
 
           {profile.email && (
             <a
