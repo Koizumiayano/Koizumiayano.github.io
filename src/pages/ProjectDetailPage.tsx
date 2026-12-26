@@ -1,6 +1,7 @@
 
 import { Link, useParams } from 'react-router'
 
+
 export function ProjectDetailPage() {
   const { id } = useParams<{ id: string }>()
 
